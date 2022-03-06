@@ -1,14 +1,16 @@
+# Backend Architecture Overview
+,,,
 src
      |
       --- endpoints
      |      |
-     |       --- Clubs
+     |       --- clubs
      |      |
-     |       --- Courses
+     |       --- courses
      |      |
-     |       --- Events
+     |       --- events
      |      |
-     |       --- Majors/Minors
+     |       --- majors/minors
      |
      |
       --- scripts
@@ -34,3 +36,4 @@ src
      |
      |
       --- server
+,,,
