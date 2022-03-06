@@ -40,4 +40,8 @@ src
 
 ##Description
 
-[`endpoints`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/endpoints) stores all API endpoints to perform CRUD operations for/with any displayable data on the D@C website.
+[`endpoints`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/endpoints) stores all API endpoints to perform CRUD operations for/with courses, majors and minors, events, and clubs.
+
+[`scripts`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/scripts) stores scripts for dynamic data query and database population operations for courses, majors and minors, events, and clubs.
+
+[`website_data_csv`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/website_data_csv) stores csv files with static data for courses, majors and minors, and clubs. The data in the courses_csv file is depecrated and only exists to serve as a list of design-related courses.
