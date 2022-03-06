@@ -46,4 +46,4 @@ src
 
 [`website_data_csv`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/website_data_csv) stores csv files with static data for courses, majors and minors, and clubs. The data in the courses_csv file is depecrated and only exists to serve as a list of design-related courses.
 
-[`server.ts`](https://github.com/cornell-dti/DesignAtCornell/blob/master/server/server.ts) runs the server on which the API endpoints are hosted on. Each endpoint has its own function that is imported from the [`endpoints`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/endpoints) directory. The command to run the server is `yarn start`.
+[`server.ts`](https://github.com/cornell-dti/DesignAtCornell/blob/master/server/server.ts) runs the server on which the API endpoints are hosted on. Each endpoint calls its respective function that is imported from the [`endpoints`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/endpoints) directory. The command to run the server is `yarn start`.
