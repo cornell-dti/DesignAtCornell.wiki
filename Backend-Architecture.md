@@ -26,7 +26,7 @@ src
      |       --- majors_minors_script.ts
      |
      |
-     | --- website_data_csv
+      --- website_data_csv
      |      |
      |       --- clubs.csv
      |      |
