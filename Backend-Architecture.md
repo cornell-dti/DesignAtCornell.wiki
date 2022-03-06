@@ -55,4 +55,4 @@ To stay in line with DTI code quality expectations, there are a few commands tha
 * `yarn format server`
 * `yarn lint:fix server`
 
-These commands exist in the [`package.json`](https://github.com/cornell-dti/DesignAtCornell/blob/master/package.json) file at the root directory, and _server_ is passed as a target to these code quality scripts.
+These commands exist in the [`package.json`](https://github.com/cornell-dti/DesignAtCornell/blob/master/package.json) file at the root directory, and `server` is passed as a target to these code quality scripts.
