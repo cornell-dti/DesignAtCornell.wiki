@@ -35,5 +35,5 @@ src
      |       --- majors.csv
      |
      |
-      --- server
+      --- server.ts
 ```
