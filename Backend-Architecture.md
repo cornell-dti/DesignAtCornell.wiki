@@ -50,7 +50,7 @@ src
 
 ## Quality of Life
 
-To stay in line with DTI code quality expectations, there are a few commands that can be run to automatically format and fix linting errors in the code. To do this, first navigate to the [`Design@Cornell`](https://github.com/cornell-dti/DesignAtCornell) directory and run the following two commands:
+To stay in line with DTI code quality expectations, there are a few commands that can be run to automatically format and fix linting errors in the code. To do this, navigate to the [`Design@Cornell`](https://github.com/cornell-dti/DesignAtCornell) directory and run the following two commands:
 
 * `yarn format server`
 * `yarn lint:fix server`
