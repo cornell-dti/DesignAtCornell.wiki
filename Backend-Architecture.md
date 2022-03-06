@@ -37,3 +37,7 @@ src
      |
       --- server.ts
 ```
+
+##Description
+
+[`endpoints`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/endpoints) stores all API endpoints to perform CRUD operations for/with any displayable data on the D@C website.
