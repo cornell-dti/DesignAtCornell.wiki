@@ -42,7 +42,7 @@ src
 
 [`endpoints`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/endpoints) stores the functions to perform CRUD operations for/with courses, majors and minors, events, and clubs. Each folder contains a file that contains functions to interact with the database for the respective data types.
 
-[`scripts`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/scripts) stores scripts for dynamic data query and database population operations for courses, majors and minors, events, and clubs. The commands to run each script can be found in [`package.json`](https://github.com/cornell-dti/DesignAtCornell/blob/master/server/package.json). It will follow the format `yarn *script-name*`
+[`scripts`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/scripts) stores scripts for dynamic data query and database population operations for courses, majors and minors, events, and clubs. The commands to run each script can be found in [`package.json`](https://github.com/cornell-dti/DesignAtCornell/blob/master/server/package.json). It will follow the format `yarn <script-name>`
 
 [`website_data_csv`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/website_data_csv) stores csv files with static data for courses, majors and minors, and clubs. The data in the courses_csv file is depecrated and only exists to serve as a list of design-related courses.
 
