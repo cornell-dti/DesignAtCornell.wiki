@@ -38,7 +38,7 @@ src
       --- server.ts
 ```
 
-##Description
+## Description
 
 [`endpoints`](https://github.com/cornell-dti/DesignAtCornell/tree/master/server/endpoints) stores all API endpoints to perform CRUD operations for/with courses, majors and minors, events, and clubs.
 
